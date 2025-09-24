@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things Fall Apart - Chapters 7-9 Study Questions</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f7f4;
+            color: #333;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #8b4513, #d2691e);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header h2 {
+            margin: 10px 0 0 0;
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+
+        .category {
+            margin-bottom: 35px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .category-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 20px;
+            font-size: 1.4em;
+            font-weight: bold;
+        }
+
+        .question-item {
+            border-bottom: 1px solid #eee;
+        }
+
+        .question-item:last-child {
+            border-bottom: none;
+        }
+
+        .question {
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+
+        .question:hover {
+            background-color: #f8f9fa;
+            border-left-color: #3498db;
+        }
+
+        .question.active {
+            background-color: #e8f4f8;
+            border-left-color: #2980b9;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #2980b9;
+            margin-right: 10px;
+        }
+
+        .question-text {
+            font-size: 1.1em;
+            color: #2c3e50;
+        }
+
+        .chapter-label {
+            font-size: 0.9em;
+            color: #6c757d;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            background-color: #f8f9fa;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .answer.show {
+            max-height: 800px;
+            padding: 20px;
+        }
+
+        .answer-content {
+            font-style: italic;
+            color: #495057;
+            line-height: 1.7;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+        }
+
+        .click-hint {
+            text-align: center;
+            color: #6c757d;
+            font-size: 0.9em;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .category-header {
+                font-size: 1.2em;
+                padding: 15px;
+            }
+            
+            .question {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Things Fall Apart</h1>
+        <h2>Chapters 7-9 Study Questions</h2>
+    </div>
+
+    <div class="click-hint">
+        📚 Click on any question to reveal the answer
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            📖 Reading Comprehension & Cultural Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">At the beginning of this chapter, the narrator states: "He grew rapidly like a yam tendril in the rainy season, and was full of the sap of life." Of whom is he speaking? What does this image indicate about this person? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The narrator is speaking about Ikemefuna. The image suggests that Ikemefuna has functioned well in Umuofia society. He is growing both physically and emotionally.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does Okonkwo feel about Ikemefuna and the relationship that he has developed with his Nwoye? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo is pleased with Ikemefuna, specifically because he feels that Ikemefuna has had a positive influence on his son. Okonkwo thinks that Ikemefuna is responsible for Nwoye's newfound appreciation for more masculine stories.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What line in the first page of the chapter would indicate that Nwoye is only acting in a certain way in order to appease his father? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The reader should understand that Nwoye is only acting "more masculinely" because he is trying to appease his father, but he still appreciates the stories that his mother will tell him. The narrator states: "On receiving such a message through a younger brother or sister, Nwoye would feign annoyance and grumble aloud about women and their troubles." The word "feign" indicates that Nwoye does not necessarily feel the way he acts.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What type of imagery does Achebe use to describe the arrival of the locusts? What is significant about this passage? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    At first the imagery almost suggests the arrival of an invading army. Then the tone shifts to a definite positive sense when the insects' tiny eyes shine like "star dust" and the sight is "full of power and beauty."
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Why do the village elders decide that Ikemefuna is to be killed? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The Oracle of the Ezeudu, who is the oldest man in the village, has commanded it.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does the clan strike an apparent harmony between the will of the Community and the needs of the Individual? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The will of the Community, as declared by the Oracle, is that Ikemefuna be killed. Okonkwo, however, is like a father to the boy, so he is commanded not to take part in the killing.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What does the reader learn about Okonkwo from the following passage: "Okonkwo did not taste any food for two days after the death of Ikemefuna. He drank palm-wine from morning till night, and his eyes were red and fierce like the eyes of a rat when it was caught by the tail and dashed against the floor." <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The reader learns that Okonkwo is more troubled about Ikemefuna's death than he is willing to admit. He is grieving. Achebe uses the image of a rat to emphasize Okonkwo's vile nature.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Again Okonkwo mentions that Ezinma should have been a boy. Why is it important that he mentions this at this point in the story? <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Mentioning it at this point in the story is important because it happens right after Okonkwo has killed a boy who was, in all respects, a part of the family—like a son. Okonkwo bears no strong love for his own eldest son, and he seems to believe that Ezinma is more a man than Nwoye.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does the reader know that Okonkwo is worried, not only about the future of his family, but also the future of the village? <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    When Okonkwo is speaking with Obierika, he mentions that he wishes Ezinma were a boy because he does not have a son who is "man enough." However, even as he speaks about Nwoye, he says, "Where are the young suckers that will grow when the old banana tree dies?" Who, he wonders, will emerge to be a leader of the village after this generation passes on?
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What does Obierika believe about Okonkwo's decision to help carry out Ikemefuna's death? What might this foreshadow? <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Obierika believes that Okonkwo will be punished. He believes that what Okonkwo did "will not please the earth. It is the kind of action for which the goddess wipes out whole families." This admonition could very well foreshadow Okonkwo's downfall and, perhaps, the downfalls of his family and village.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does this chapter establish that things are changing within the village? <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    First, Ofoedu tells Obierika and Okonkwo that strange things are happening. Then, Obierika discusses the way the young men cannot tap the trees as they did in the past. Okonkwo wonders where the men are who are going to take over for the "old banana tree."
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How are white people introduced in this chapter? What is the tone of the chapter at the time they are introduced? <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The white people are introduced after the tribesmen finish talking about the changes in some village customs. The men disagree with the changes and say that they will begin a quarrel. At this point, Obierika tells the group that others have spoken of people who are white as chalk. These people, it is rumored, have no toes. The tone is incredulous; the tribesmen compare the white men with a leper who is in the village.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What is an ogbanje and how does it relate to Ezinma's illness? <span class="chapter-label">(Chapter 9)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    An ogbanje is a wicked child-spirit who torments its mother by continually being born to the same mother and dying in infancy. Ezinma is her mother's only living child, the mother having had nine children die extremely young. It is thought that the other nine were actually an ogbanje. Now Ezinma is also ill—perhaps she too is an incarnation of the ogbanje.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            🧠 Character Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Consider the following lines and discuss whether or not you think they are the way everyone in Umuofia feels or just the way Okonkwo feels. <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    This statement describes Okonkwo's thoughts about Nwoye. He is pleased that Nwoye is acting as if he is put off by the women. However, the statement does not necessarily mean that all men in the Umuofian tribe believe that it is the way they are supposed to treat women. The fact that Nwoye himself prefers the stories that women tell and prefers to work alongside the women would indicate that Okonkwo might be alone in his assumptions. Also, Achebe does not present Okonkwo's actions toward women positively or sympathetically. Thus, there is no reason to conclude that Okonkwo's attitudes reflect his society's attitudes.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does Okonkwo define manliness? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo defines manliness through misogynistic tendencies, blood, and violence.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Why does Okonkwo dress to go with the men who are taking Ikemefuna instead of staying removed from the business as he is told? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo does not stay out of it because he is afraid that he will be seen as weak.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does Okonkwo once again place his own fears above the good of his community? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Because he, once again, fears being seen as weak, when Ikemefuna appeals to him as a father, Okonkwo draws his machete and delivers the killing blow. Okonkwo was specifically told not to play a part in Ikemefuna's killing because it would not be right for the boy's father figure to take part in his death.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What theme is advanced by the following passage: "When did you become a shivering old woman,' Okonkwo asked himself, 'you, who are known in all the nine villages for your valor in war? How can a man who has killed five men in battle fall to pieces because he has added a boy to their number? Okonkwo, you have become a woman indeed." <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    This passage advances the theme of Okonkwo's inappropriate pride and fear of weakness. In this instance, his grief is natural and appropriate, yet he cannot see beyond considering it a form of weakness.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How could the following statement function as foreshadowing in the novel: "Okonkwo was not a man of thought but of action." <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    This characterization illustrates Okonkwo's fiery temperament. In several situations, Okonkwo is quick to act because he does not know how to deal with his emotions. He does not want to talk about how to react to a situation because to do so would be to make him seem weak. This assessment of Okonkwo might signal a significant event in his life to which he will react in an irreparable way. His rashness has grown progressively worse. Earlier in the novel he tried to shoot one of his wives because he was angry. Then, he violated the Week of Peace. Then he killed Ikemefuna, all behavior that might anger the Earth.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does Okonkwo's helplessness manifest itself? <span class="chapter-label">(Chapter 9)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    As in other similar situations, Okonkwo's helplessness manifests itself in anger. He is angry at Ekwefi for not filling the pot correctly.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            ✨ Literary Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Why does Achebe spend so much time setting up the dichotomy between Okonkwo and Nwoye? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    It is necessary for Achebe to establish this father-son dynamic in order for the reader to understand what happens later in the novel between the two.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Achebe includes one of the stories that Nwoye likes to hear his mother tell. Why does this story appear here? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The story is about a great drought and a great rain that occurred because of a quarrel between the Earth and the Sky. The story should remind the reader of what Okonkwo went through when he was trying to establish his yam crop. Okonkwo experienced a great drought and flood. The story describes how the Sky, after withholding rain for seven years, finally felt sorry for the Earth and tried to help. One could compare this to the way that Okonkwo refuses to bend in the face of suffering, but instead tries to maintain his strong masculinity, even when it may not be the best choice.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does Achebe change the setting to complement what is happening in the story? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    At the beginning of the journey, the men are laughing and joking. When they reach the edge of the village, they become quiet. As they travel farther, the setting changes into a more isolated and desolate place. "The footway had now become a narrow line in the heart of the forest. The short trees and sparse undergrowth which surrounded the men's village began to give way to giant trees and climbers which perhaps had stood from the beginning of things, untouched by the ax and the bush-fire." The fact that the men are moving into an isolated area, hidden from the villages and not traveled often, indicates that Ikemefuna's death is serious to the clan.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What is the purpose of Nwoye's point of view? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Nwoye's point of view allows Achebe to question some of the village traditions and culture.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What two themes have been identified by the end of Chapter 7? <span class="chapter-label">(Chapter 7)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    One theme that should be apparent is the danger of Okonkwo's pride—his fear of being seen as weak. Already he has endangered his standing in the tribe by violating the Week of Peace, and he has committed the heinous act of killing the boy who considered him a father. Second, the theme of cultural conflict and change is introduced when Nwoye begins to question his "brother's" death and the killing of the innocent twin babies.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Achebe spends some time developing the story of Ozoemena and Ndulue. What is the purpose of this story? What does it illustrate about the differences in the way of thinking between Okonkwo and Obierika, but also about the village as a whole? <span class="chapter-label">(Chapter 8)</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The story describes a couple who are so close that upon the husband's death, the wife also dies. Okonkwo questions Ozoemena's manliness because of this, but Obierika does not judge the two. Obierika is quick to defend Ndulue. The difference in the men's thinking is indicative of the differences that one might find among people in the village. In some ways Umuofia is a flexible culture in the way that it can adapt to certain changes; however, Okonkwo cannot adapt in the same way. He is inflexible.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAnswer(questionElement) {
+            const answer = questionElement.nextElementSibling;
+            const isCurrentlyOpen = answer.classList.contains('show');
+            
+            // Simply toggle the clicked answer without closing others
+            if (isCurrentlyOpen) {
+                answer.classList.remove('show');
+                questionElement.classList.remove('active');
+            } else {
+                answer.classList.add('show');
+                questionElement.classList.add('active');
+            }
+        }
+
+        // Add smooth scrolling effect
+        document.querySelectorAll('.question').forEach(question => {
+            question.addEventListener('click', function() {
+                setTimeout(() => {
+                    this.scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'nearest' 
+                    });
+                }, 200);
+            });
+        });
+    </script>
+</body>
+</html>
